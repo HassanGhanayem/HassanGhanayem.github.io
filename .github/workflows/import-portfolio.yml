@@ -20,7 +20,7 @@ jobs:
           base=https://hasan-ghanayem.charmingflame16.chatgpt.site
           for f in index.html journey.js journey.css andalus.css andalus.js andalus.webp Naskh-Bold.woff Naskh-Regular.woff Naskh-license.txt zellij.svg; do
             echo "Copying $f"
-            curl --fail --silent --show-error --max-time 25 --retry 2 --max-filesize 2000000 "$base/$f" -o "$f"
+            curl --location --max-redirs 6 --proto '=https' -w 'HTTP %{http_code} %{content_type} %{size_download} bytes\n' --fail --silent --show-error --max-time 25 --retry 2 --max-filesize 2000000 "$base/${f#index.html}" -o "$f"
             test -s "$f"
             git add -- "$f"
           done
