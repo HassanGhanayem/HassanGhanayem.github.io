@@ -1,0 +1,151 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Hasan Ghanayem | Projects, Business Development & Training</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{--bg:#0b0c0d;--fg:#f8f4ea;--gold:#e3bf80;--dim:#b8b9b8;--line:#ffffff26;--a:#75dacb;margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Arial,sans-serif}body.light{--bg:#faf7ef;--fg:#191815;--gold:#865616;--dim:#51514d;--line:#0002;--a:#076963}header,section,footer{margin:auto;width:min(88%,1240px)}header,nav,.actions,.tools{display:flex;align-items:center;gap:26px}header{height:90px;justify-content:space-between;border-bottom:1px solid var(--line)}a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}button{background:none;border:none;padding:4px}nav,.tools,.actions{font-size:14px}a:hover,button:hover,summary:hover{color:var(--gold)}strong,h1,h2,h3,b{font-family:Georgia,serif;font-weight:400}strong{font-size:24px;letter-spacing:-.8px}strong:after{content:'.';color:var(--gold)}.tools{gap:13px}.mode{font-size:24px}.hero{position:relative;isolation:isolate}.intro{padding:clamp(70px,8vw,125px) 0;min-height:570px}canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}[dir=rtl] canvas{transform:scaleX(-1)}small{font-size:11px;letter-spacing:2.3px;text-transform:uppercase;color:var(--gold);font-weight:600}i{display:inline-block;width:7px;height:7px;background:var(--a);border-radius:100%;margin-inline-end:10px;box-shadow:0 0 12px var(--a)}h1{font-size:clamp(68px,8.5vw,135px);line-height:.96;letter-spacing:-.055em;margin:30px 0}em{color:var(--gold);font-weight:400}p{color:var(--dim);max-width:620px}.intro p{font-size:clamp(17px,1.45vw,22px);max-width:530px;width:52%}.actions{margin-top:34px;flex-wrap:wrap}.cta{background:var(--gold);color:var(--bg);padding:13px 24px;border-radius:4px;font-weight:bold}.cta:hover{background:var(--fg);color:var(--bg)}.stats,.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4%}.stats{padding:34px 0;border-block:1px solid var(--line);color:var(--dim);font-size:14px}.stats div+div{border-inline-start:1px solid var(--line);padding-inline-start:14%}b{display:block;color:var(--gold);font-size:clamp(36px,4vw,62px);line-height:1.25}article,footer{padding:84px 0;border-bottom:1px solid var(--line)}h2{font-size:clamp(39px,5vw,78px);letter-spacing:-.04em;line-height:1.1;margin:22px 0 40px}h3{font-size:28px;line-height:1.2;margin:16px 0}details{border-top:1px solid var(--line);padding:22px 0}summary{cursor:pointer;font-size:21px}summary span{color:var(--gold);font-size:14px;margin-inline-end:22px}.case{background:linear-gradient(120deg,#c996441f,#33988212);padding:6%;margin-top:60px}.case p{max-width:760px}.case a,footer a{color:var(--a)}[dir=rtl] *{letter-spacing:0;line-height:1.55}[dir=rtl] h1{line-height:1.16}footer{overflow-wrap:anywhere}
+@media(max-width:760px){nav{display:none}header{height:72px}strong{font-size:20px}.intro{padding:64px 0 175px;min-height:0}.intro p{width:100%}h1{font-size:17vw}.stats{font-size:12px;gap:2%}.stats div+div{padding-inline-start:9%}.grid{display:block}.grid div{margin-bottom:38px}.actions{gap:18px}.cta{padding:12px 16px}article,footer{padding:52px 0}.case{padding:8%}small{letter-spacing:1.4px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:760px){.intro{padding:42px 0 285px}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes rise{from{opacity:0;transform:translateY(32px);filter:blur(7px)}}
+.intro>*{animation:rise .85s backwards cubic-bezier(.2,.7,.2,1)}
+h1{animation-delay:.12s!important}.intro p{animation-delay:.24s}.actions{animation-delay:.36s}
+canvas{animation:rise 1.2s backwards}
+.cta,.grid div,summary{transition:transform .35s,box-shadow .35s}
+.cta:hover{transform:translateY(-4px);box-shadow:0 10px 40px #dda94445}
+.grid div:hover{transform:translateY(-7px)}summary:hover{transform:translateX(5px)}
+@keyframes progress{from{scale:0 1}to{scale:1 1}}
+@supports(animation-timeline:scroll()){body:before{content:"";position:fixed;inset:0 0 auto;height:3px;background:var(--gold);transform-origin:left;animation:progress linear both;animation-timeline:scroll();z-index:10}}
+}
+ .atlas{position:absolute;inset-inline-end:3%;top:50%;transform:translateY(-50%);width:min(44vw,570px)}
+.atlas canvas,[dir=rtl] .atlas canvas{position:relative;z-index:0;inset:auto;display:block;width:100%;height:auto;aspect-ratio:1.17;transform:none;pointer-events:auto;touch-action:pan-y;cursor:grab}
+.routes{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;direction:ltr;color:var(--gold);margin-top:-8px}
+.routes button{border:1px solid var(--line);border-radius:50%;width:42px;height:42px;font:24px/1 Georgia}
+output{min-width:190px;text-align:center;letter-spacing:.04em}
+[dir=rtl] output{direction:rtl}
+@media(max-width:900px){nav{display:none}.intro{padding:30px 0 0;min-height:0}.intro p{width:100%;margin:12px 0;font-size:16px}.intro h1{font-size:min(13.3vw,88px);margin:17px 0}.intro .actions{margin-top:18px;gap:14px;font-size:13px}.intro .cta{padding:12px}.atlas{position:relative;inset:auto;transform:none;width:min(100%,460px);margin:0 auto 24px}header{gap:6px}header strong{font-size:18px}.tools{gap:6px}.intro small{letter-spacing:1px}}
+</style>
+<link rel="stylesheet" href="andalus.css">
+<link rel="stylesheet" href="journey.css">
+<header><strong>Hasan Ghanayem</strong><nav><a href="#work" data-ar="خبراتي">Expertise</a><a href="#path" data-ar="مسيرتي">Journey</a><a href="#case" data-ar="حكايات وأمثال">Storytelling</a><a href="#contact" data-ar="تواصل معي">Contact</a></nav><div class=tools><button id=lang>العربية</button><button class=mode aria-label="Switch theme">☼</button></div></header>
+<div class=hero><section class=intro><small data-ar="عمّان، الأردن · مستعد للانتقال"><i></i>Amman, Jordan &nbsp; / &nbsp; Open to relocation</small>
+<h1>Hasan<br><em>Ghanayem</em></h1>
+<p data-ar="أقود مشاريع من أول لقاء مع العميل حتى تسليم المنتج، وأدرّب الفرق التي تحوّل الاتفاق إلى واقع.">I lead projects from the first client conversation to delivery, and train the teams that make it happen.</p>
+<div class=actions><a href="#contact" class=cta data-ar="لنعمل معًا ←">Let’s work together &nbsp; →</a><a href="#work" data-ar="استكشف خبراتي ↓">Explore my work &nbsp; ↓</a></div></section><div class="atlas"><canvas aria-label="Interactive globe"></canvas><div class="routes"><button aria-label="Previous market">‹</button><output></output><button aria-label="Next market">›</button></div></div></div>
+<section><article id=work><small data-ar="٠١ / خبراتي">01 / Expertise</small><h2 data-ar="وراء كل رقم حكاية">Behind the <em>numbers.</em></h2><div class="metrics"><details class="metric"><summary><span class="digits"><b dir="ltr">30+</b><svg viewBox="0 0 128 128" fill="none" stroke="currentColor" aria-hidden="true"><g transform="rotate(0 64 64)"><path d="M64 64 Q35 41 64 15 T64 64" fill="none"/><circle cx="64" cy="15" r="3" fill="currentColor"/></g><g transform="rotate(45 64 64)"><path d="M64 64 Q35 41 64 15 T64 64" fill="none"/><circle cx="64" cy="15" r="3" fill="currentColor"/></g><g transform="rotate(90 64 64)"><path d="M64 64 Q35 41 64 15 T64 64" fill="none"/><circle cx="64" cy="15" r="3" fill="currentColor"/></g><g transform="rotate(135 64 64)"><path d="M64 64 Q35 41 64 15 T64 64" fill="none"/><circle cx="64" cy="15" r="3" fill="currentColor"/></g><g transform="rotate(180 64 64)"><path d="M64 64 Q35 41 64 15 T64 64" fill="none"/><circle cx="64" cy="15" r="3" fill="currentColor"/></g><g transform="rotate(225 64 64)"><path d="M64 64 Q35 41 64 15 T64 64" fill="none"/><circle cx="64" cy="15" r="3" fill="currentColor"/></g><g transform="rotate(270 64 64)"><path d="M64 64 Q35 41 64 15 T64 64" fill="none"/><circle cx="64" cy="15" r="3" fill="currentColor"/></g><g transform="rotate(315 64 64)"><path d="M64 64 Q35 41 64 15 T64 64" fill="none"/><circle cx="64" cy="15" r="3" fill="currentColor"/></g><circle cx="64" cy="64" r="7" fill="currentColor"/></svg></span><span class="caption" data-ar="حسابًا تجاريًا أديرها">B2B accounts managed</span><span class="fold"><span data-ar="تطوير الأعمال">Business development</span><span class="plus" aria-hidden="true">+</span></span></summary><div class="note"><p data-ar="أحوّل فكرة العميل إلى منتج بعلامته الخاصة عبر تطوير العينات والتسعير والتفاوض. وصل نحو عشرة حسابات جديدة إلى الإنتاج خلال سنتي الأولى.">I help clients develop beverages under their own brands, from samples to pricing and negotiations. About ten new accounts reached production in my first year.</p></div></details><details class="metric"><summary><span class="digits"><b dir="ltr">11</b><svg viewBox="0 0 128 128" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="64" cy="64" r="42"/><ellipse cx="64" cy="64" rx="21" ry="42"/><path d="M22 64H106M29 41Q64 53 99 41M29 87Q64 75 99 87M64 22V106"/><ellipse cx="64" cy="64" rx="60" ry="18" transform="rotate(-32 64 64)"/><circle cx="108" cy="30" r="4" fill="currentColor"/></svg></span><span class="caption" data-ar="دولة تعاملت مع عملائها مباشرة">Countries served directly</span><span class="fold"><span data-ar="إدارة المشاريع">Project management</span><span class="plus" aria-hidden="true">+</span></span></summary><div class="note"><p data-ar="أتابع مشاريع التصنيع بعلامات خاصة في هذه الأسواق. قبل تحديد موعد إطلاق مشروب، أراجع مع الفرق اعتماد العيّنة والتصميم وتوفر المواد ومواعيد طباعة العبوات. أتابع بعدها الإنتاج والتصدير والتسليم.">Across these markets, I coordinate private-label projects. Before committing to a beverage launch date, I check sample approvals, artwork, material availability and can printing schedules. I then coordinate production, export and delivery.</p></div></details><details class="metric"><summary><span class="digits"><b dir="ltr">85%</b><svg viewBox="0 0 128 128" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="64" cy="64" r="50" stroke-dasharray="1 5.28" stroke-width="7"/><circle cx="64" cy="64" r="38" opacity=".22" stroke-width="6"/><circle class="percent" transform="rotate(-90 64 64)" cx="64" cy="64" r="38" stroke-width="6" stroke-linecap="round" stroke-dasharray="203 240"/><path d="M46 64l12 12 23-25" stroke-width="3"/></svg></span><span class="caption" data-ar="نسبة التوظيف بعد تدريب نجمة">Employment after NAJMAH training</span><span class="fold"><span data-ar="التدريب والتوظيف">Training & employment</span><span class="plus" aria-hidden="true">+</span></span></summary><div class="note"><p data-ar="في مشروع نجمة، عملت مع أصحاب الأعمال وقدّمت تدريبًا للمشاركين. بلغت نسبة التوظيف بعد التدريب ٨٥٪، وهي النتيجة التي أعتز بها أكثر من غيرها.">At NAJMAH, I worked with business owners and delivered training to participants. The outcome I’m proudest of is that 85% found employment after training.</p></div></details></div><details><summary data-ar="الأسواق التي تعاملت معها">Markets I’ve worked with</summary><p data-ar="الأردن وقطر والسعودية والإمارات والكويت والبحرين وعُمان وليبيا والعراق ومصر والولايات المتحدة.">Jordan, Qatar, Saudi Arabia, UAE, Kuwait, Bahrain, Oman, Libya, Iraq, Egypt and the United States.</p></details>
+<details><summary data-ar="الذكاء الاصطناعي في عملي">How I use AI</summary><p data-ar="أستخدم الذكاء الاصطناعي لتحليل البيانات ومقارنة الأسواق وتحضير المفاوضات وأتمتة التقارير. أقدّر أنه يوفّر لي أكثر من عشر ساعات أسبوعيًا.">I use AI to analyze sales data, compare markets, prepare negotiations and automate reporting. I estimate that these workflows save me over ten hours a week.</p></details></article>
+</section>
+<article id="path">
+<div class="cinema">
+<div class="scene">
+<div class="chapter"><small data-ar="٠٢ / محطات مسيرتي">02 / My journey</small><span dir="ltr" class="frame"></span></div>
+<canvas id="film" aria-hidden="true"></canvas>
+<div class="rail" dir="ltr"></div>
+<div class="story" aria-live="polite" aria-atomic="true">
+<h2></h2><p></p>
+</div>
+<div class="transport">
+<button class="back" aria-label="Previous stop">←</button>
+<span class="hint" data-ar="مرّر أو اختر محطّة">Scroll or choose a stop</span>
+<button class="forward" aria-label="Next stop">→</button>
+</div>
+</div></div></article><section>
+<article id="case" class="andalus">
+<div class="colophon"><small data-ar="٠٣ / مؤسّس وحكواتي">03 / Founder &amp; storyteller</small><span class="rule"></span><span class="seal" aria-hidden="true"></span></div>
+<div class="binding">
+<div class="spread">
+<div class="plate">
+<img src="andalus.webp" width="1122" height="1402" alt="أب يقرأ لابنه في ضوء فانوس تحت قوس أندلسي" loading="lazy">
+<span class="lantern" aria-hidden="true"></span>
+<span class="motes" aria-hidden="true"></span>
+</div>
+<div class="paper">
+<div class="illuminated">
+<h2 dir="rtl" lang="ar">حِكايات وأمثال</h2>
+<span class="translation" data-ar="من تراثنا الشعبيّ إلى حكايات الأطفال">Arabic proverbs retold for children</span>
+<div class="flourish" aria-hidden="true"><span class="seal"></span></div>
+<div class="leaves" aria-live="polite" aria-atomic="true">
+<div class="leaf">
+<h3 data-ar="حين يكبر أولادي، أتمنّى أن يسمعوا صوتي كلّما مرّ بهم مَثَل.">When my children grow up, I hope they’ll hear my voice in a familiar proverb.</h3>
+<p data-ar="لذلك بدأتُ «حكايات وأمثال». أختار مثلًا من كلام أهلنا، وأنسج حوله حكايةً نقرؤها معًا، ثمّ أغنيةً يأخذها الصغار معهم حين نُغلق الكتاب.">That’s why I started حكايات وأمثال. I take a saying our families grew up with and turn it into a story we can read together, then a song the children can carry with them after we close the book.</p>
+</div>
+<div class="leaf" hidden>
+<h3 dir="rtl" lang="ar">«على قدّ لحافك مدّ إجريك»</h3>
+<p data-ar="كيف أشرح هذا المثل لطفل؟ أعطيتُ الملك مرجان لحافًا أزرق صغيرًا. كلّما سحبه ليغطّي كتفيه، طلّت أصابع قدميه من تحته. وهنا أتوقّف قليلًا، لأترك للصغير متعة أن يجد الحلّ قبل الملك.">How do you teach a child to live within their means? I gave King Marjan a little blue blanket. Every time he pulled it up to his shoulders, his toes peeked out. That’s where I pause, so the child gets a chance to solve the puzzle before the king does.</p>
+</div>
+<div class="leaf" hidden>
+<h3 data-ar="ماذا علّمتني ثلاث عائلات؟">What did three families teach me?</h3>
+<p data-ar="جرّبتُ القراءة مع ثلاث عائلات. استغرقت الحكاية بين ثلاثين وخمس وأربعين دقيقة، وفضّلت العائلات أن تقرأها على جلستين. فبدأتُ أجرّب نصوصًا أقصر لمجموعة من عشر حكايات، ليبقى في آخر كلّ ليلة وقتٌ لحديثٍ بين أبٍ وطفله.">I tested the story with three families. Reading took 30 to 45 minutes, and they preferred two sittings. I began trying shorter versions for a collection of ten tales, leaving a little more of the evening for a parent and child to talk.</p>
+</div>
+</div>
+<div class="turns">
+<button class="earlier" aria-label="Previous page" disabled><span aria-hidden="true">←</span></button>
+<span class="folio" dir="ltr">1 / 3</span>
+<button class="later"><span class="turntext">The king’s blanket</span><span aria-hidden="true">→</span></button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<a class="song" href="https://www.youtube.com/@HekayatWaAmthal"><svg aria-hidden="true" width="17" height="19" viewBox="0 0 17 19"><path fill="currentColor" d="M2 1L16 9.5 2 18Z"/></svg><span data-ar="اسمع أغاني حكايات وأمثال">Listen to the songs on YouTube</span></a>
+</article>
+</section>
+<footer id=contact><small data-ar="٠٤ / تواصل معي">04 / Contact</small><h2 data-ar="ما المشروع الذي تعمل عليه؟">What are you working on?</h2><div class=actions><a href="mailto:hibrahem5@hotmail.com">hibrahem5@hotmail.com</a><a dir=ltr href="tel:+962790058348">+962 79 005 8348</a><a href="https://wa.me/962790058348">WhatsApp ↗</a><a href="https://www.linkedin.com/in/hasan-ghanayem-79a570135/">LinkedIn ↗</a></div></footer>
+<script>
+const c=document.querySelector('canvas'),g=c.getContext('2d'),mode=document.querySelector('.mode'),lang=document.querySelector('#lang')
+const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches,rad=Math.PI/180,{cos,sin}=Math
+const markets=[['USA','أمريكا',-77,39],['UAE','الإمارات',54,24],['Libya','ليبيا',13,33],['Qatar','قطر',51,25],['Egypt','مصر',31,30],['Saudi Arabia','السعودية',47,25],['Iraq','العراق',44,33],['Oman','عُمان',58,24],['Kuwait','الكويت',48,29],['Bahrain','البحرين',50.6,26]]
+const land=[],bits=atob('AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAX/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//8f3/3sYAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAP9/n/////gAAAaAAZYAAAeAAAAAAAAAAAAAAAAAGn98f////8AAAPwAAAAAAAAcAAAAAAAAAAAAAADgAAOAP/////AAADAAAAAAABANAAAAAAAAAAAAAAA9zhjAAH///+AAAAAAAAHgAAf/8AA/AAAAAAAAAAdAAAAAAD///8AAAAAAAAYAAD//oAAAAAAAAAAAAAe8x63AAA///IAAAAAAABgDA/////wCAAAAwAEAAAI/wMb/gAf//sAAAAAAAAgHb/////z/+AABAB//wPI/+sEn4Bv//wAAAAf8AADHf////////+C8wH/////lQ3mF4AP/4AAAAB//xjf7v///////////7A////////+B/gf/gAAAAH/94///f///////////GH////////0P5Af4AH4AAPx+H///////////////AAf//////9Ng+APwADAAA/3////////////////+AD///////8COMAHwAAAAD/P////////////////4AB/7/////4APwAAgAAAAD/P//////////////wfAAA+AH////4APzAAAAAAAH/D////////////+RhgAAAFAA////8AH/gAAAAAIAOj////////////4AHgAAAQAAv////gX/gAAAAAMBmP////////////wAPgAACAAAX////+f/4AAAAAyAwf////////////AAPAAAAAAAD////+f/+AAAAA3D//////////////8AMAAAAAAAB/////f/8AAAABHn//////////////9AIAAAAAAAB//////8QAAAAAMf//////////////9AQAAAAAAAAf/////2HAAAAAB///////////////4AAAAAAAAAAf/////+AgAAAAB///////////////4AAAAAAAAAAf//////AAAAAAB///yfx/////////wAAAAAAAAAAf/////yAAAAAAB/z/gPj/////////jAAAAAAAAAAf/////gAAAAAA/wY/gDx////////8HAAAAAAAAAAf////+AAAAAAA/gGfnn4////////wAAAAAAAAAAAf////+AAAAAAA/AAZ//4///////1gGAAAAAAAAAAP////8AAAAAAA/ACM//4///////hwEAAAAAAAAAAH////4AAAAAAAMLgAX/9///////4wcAAAAAAAAAAH////4AAAAAAAN/gDC/////////wz8AAAAAAAAAAB////gAAAAAAAf/gAA/////////wLgAAAAAAAAAAA////AAAAAAAA//8YB/////////4EAAAAAAAAAAAAX///AAAAAAAB///f//////////4AAAAAAAAAAAAAf/5hAAAAAAAB//////z///////4AAAAAAAAAAAAAb/gBAAAAAAAH////8/5///////wAAAAAAAAAAAAAF/gBgAAAAAAP////+/4P//////wAAAAAAAAAAAAAE/gAAAAAAAAP////+f8wH/////gAAAAAAAAAAAAAAfgAAAAAAAAf/////P/4D/////IAAAAAAAAAAAAAAPgAQAAAAAAf/////v/8D//f/wAAAAAAAAAAAAAAAPgwOAAAAAAf/////n/4A/8P+AAAAAAAAAAAAAAAAHxwAwAAAAAf/////n/wAfwP+wAAAAAAAAAAAAAAAB/gAAAAAAAf/////z/gAfgH+AMAAAAAAAAAAAAAAAT8AAAAAAAf/////z+AAfAB/AIAAAAAAAAAAAAAAAB+AAAAAAAf/////94AAOAB/gIAAAAAAAAAAAAAAAAMAAAAAAAf//////AAAOAA/gAAAAAAAAAAAAAAAAAEBQAAAAAf/////+MAAGABHgHAAAAAAAAAAAAAAAACDfgAAAAH//////8AAGAACAAAAAAAAAAAAAAAAAABP/wAAAAH//////4AAFAAgADAAAAAAAAAAAAAAAAAP/4AAAAD//////4AABgAQABAAAAAAAAAAAAAAAAAP//gAAAA+D////wAAAAGYBwAAAAAAAAAAAAAAAAAH//wAAAAAA////wAAAADYDAAAAAAAAAAAAAAAAAAP//wAAAAAAf///AAAAABoPgQAAAAAAAAAAAAAAAAf//4AAAAAA///+AAAAAA0fuAAAAAAAAAAAAAAAAA///+AAAAAA///8AAAAAAYfASgAAAAAAAAAAAAAAA////AAAAAA///4AAAAAA8fYCYAAAAAAAAAAAAAAA////8AAAAAf//4AAAAAAODEh/AAAAAAAAAAAAAAA/////AAAAAP//wAAAAAAGAAAPgAAAAAAAAAAAAAAf////gAAAAP//wAAAAAADAABHwIAAAAAAAAAAAAAf////gAAAAH//wAAAAAAAOiAPYAAAAAAAAAAAAAAP////AAAAAH//4AAAAAAAACAAMAAAAAAAAAAAAAAP///+AAAAAH//4AAAAAAAAAEAAAAAAAAAAAAAAAAH///+AAAAAH//4AAAAAAAAAHhAAAAAAAAAAAAAAAH///8AAAAAP//4IAAAAAAAAvjAAAAAAAAAAAAAAAD///8AAAAAP//4cAAAAAAAB/jgAAAAAAAAAAAAAAA///8AAAAAP//h4AAAAAAAH/7gAAAAAAAAAAAAAAAf//8AAAAAP//B4AAAAAAAH//wAAAAAAAAAAAAAAAf//4AAAAAH/+AwIAAAAAAf//4AAAAAAAAAAAAAAAf//4AAAAAH//BwAAAAAAB///8AIAAAAAAAAAAAAAf//AAAAAAD//BwAAAAAAD///+AAAAAAAAAAAAAAAf/8AAAAAAD/+BgAAAAAAD////AAAAAAAAAAAAAAAf/4AAAAAAD/8AAAAAAAAD////AAAAAAAAAAAAAAAf/8AAAAAAD/8AAAAAAAAD////AAAAAAAAAAAAAAA//4AAAAAAB/4AAAAAAAAB////AAAAAAAAAAAAAAA//wAAAAAAA/wAAAAAAAAB////AAAAAAAAAAAAAAA//gAAAAAAA/gAAAAAAAAB/h//AAAAAAAAAAAAAAA//AAAAAAAA/AAAAAAAAAB8Av+AAAAAAAAAAAAAAA/8AAAAAAAAAAAAAAAAAAAAAP8AAQAAAAAAAAAAAB/8AAAAAAAAAAAAAAAAAAAAAH8AAIAAAAAAAAAAAB/4AAAAAAAAAAAAAAAAAAAAADQAAOAAAAAAAAAAAB/gAAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAB+AAAAAAAAAAAAAAAAAAAAAAA4AAIAAAAAAAAAAAB/AAAAAAAAAAAAAAAAAAAAAAAYAAwAAAAAAAAAAAB8AAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAAAAD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABwIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAALwAAE//eDP8AAAAAAAAAAAAAAAACAAAAAAAAAAAD//+B///////wAAAAAAAAAAAAAAA/AAAAAAAAAADv//8H////////+AAAAAAAAAAAAAA/gAAAABQ///////8//////////+AAAAAAAAAEAAAHwAAAAP///////////////////+AAAAAAAIUD////wAAAAP///////////////////wAAAAA////////+AAAAP////////////////////AAAADB///////4AAAAP/////////////////////gAABD///////8wIAPA//////////////////////gAAAAf///////4AQ/gD////////////////////8AAAAA/////////8AAP//////////////////////AAAsH//////////n////////////////////////8A/wP/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////')
+for(let i=0;i<28800;i++)if(bits.charCodeAt(i>>3)&(128>>(i%8)))land.push([i%240*1.5-179.25,89.25-Math.floor(i/240)*1.5])
+let idx=0,time=0,last=0,lon=-20,drag=null,hold=0
+const panel=document.querySelector('.atlas'),label=panel.querySelector('output')
+function select(n){idx=(idx+n+10)%10;time=0;hold=0;if(reduced)lon=(36+markets[idx][2])/2;draw()}
+panel.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>select(i?1:-1))
+c.onpointerdown=e=>{drag=[e.clientX,lon];c.setPointerCapture(e.pointerId)}
+c.onpointermove=e=>{if(drag){lon=drag[1]+(drag[0]-e.clientX)*.43;hold=1700;draw()}}
+c.onpointerup=c.onpointercancel=()=>drag=null
+function draw(){
+let w=c.clientWidth,h=c.clientHeight,d=Math.min(devicePixelRatio,2),r=Math.min(w*.395,h*.39),light=document.body.classList.contains('light'),ar=document.documentElement.lang==='ar',m=markets[idx]
+let txt=(ar?'عمّان ← ':'Amman → ')+m[+ar]
+if(label.value!==txt)label.value=txt
+if(c.width!==Math.floor(w*d)||c.height!==Math.floor(h*d)){c.width=w*d;c.height=h*d}
+g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);g.translate(w/2,h/2)
+function dot(x,y,s,color){g.fillStyle=color;g.beginPath();g.arc(x,y,s,0,7);g.fill()}
+let grad=g.createRadialGradient(-r*.4,-r*.55,0,0,0,r)
+grad.addColorStop(0,light?'#fcfaf0':'#214853');grad.addColorStop(.965,light?'#d1e4e2':'#07131e');grad.addColorStop(1,light?'#98bfbc':'#245263')
+g.shadowColor='#4fcddb55';g.shadowBlur=32;dot(0,0,r,grad);g.shadowBlur=0
+function project(x,y,k=1){
+let a=(x-lon)*rad,b=y*rad,z=cos(a)*cos(b),v=sin(b)
+return [r*k*sin(a)*cos(b),r*k*(.5*z-.866*v),.866*z+.5*v]}
+g.strokeStyle=light?'#17576325':'#98edff24';g.lineWidth=.6;g.beginPath()
+for(let j=-180;j<180;j+=15)for(let p=0;p<2;p++){
+if(p&&Math.abs(j)>75)continue
+let pen=false
+for(let i=p?-180:-90;i<=(p?180:90);i+=3){let [x,y,z]=p?project(i,j):project(j,i);if(z>0)g[pen?'lineTo':'moveTo'](x,y);pen=z>0}}
+g.stroke()
+g.beginPath()
+for(let pt of land){let [x,y,z]=project(...pt);if(z>.04){let s=r*.0075*Math.sqrt(z);g.moveTo(x+s,y);g.arc(x,y,s,0,7)}}
+g.fillStyle=light?'#226573':'#80cede';g.fill()
+let gold=light?'#a35400':'#ffcf78'
+for(let route of markets){
+let active=route===m,pen=false
+g.beginPath()
+for(let i=0;i<=80;i++){
+let t=i/80,[x,y,z]=project(35.93+(route[2]-35.93)*t,31.95+(route[3]-31.95)*t+sin(Math.PI*t)*(active?18:10),1+.09*sin(Math.PI*t))
+if(z>0)g[pen?'lineTo':'moveTo'](x,y);pen=z>0}
+g.strokeStyle=active?gold:gold+'65';g.lineWidth=active?1.8:.8;g.stroke()
+let [x,y,z]=project(route[2],route[3]);if(z>0)dot(x,y,active?4:2,gold)}
+let t=reduced?.5:time%2200/2200
+let [x,y,z]=project(35.93+(m[2]-35.93)*t,31.95+(m[3]-31.95)*t+sin(Math.PI*t)*18,1+.09*sin(Math.PI*t))
+if(z>0){g.shadowBlur=14;g.shadowColor=gold;dot(x,y,3.6,light?gold:'white');g.shadowBlur=0}
+;[x,y,z]=project(35.93,31.95)
+if(z>0){dot(x,y,8+12*t,gold+'42');dot(x,y,5,gold);dot(x,y,2,'white')}
+}
+function loop(now){
+if(now-last>38&&scrollY<panel.getBoundingClientRect().bottom+scrollY){
+let dt=Math.min(60,now-last);last=now
+if(!drag){if(hold>0)hold-=dt;else{time+=dt;if(time>=4400)select(1);lon+=((36+markets[idx][2])/2+sin(time/800)*5-lon)*.065;draw()}}}
+requestAnimationFrame(loop)}
+if(!reduced)requestAnimationFrame(loop)
+mode.onclick=()=>{mode.textContent=document.body.classList.toggle('light')?'☾':'☼';draw()}
+lang.onclick=()=>{let ar=document.documentElement.lang==='en';document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';lang.textContent=ar?'English':'العربية';document.querySelectorAll('[data-ar]').forEach(el=>{el.dataset.en??=el.innerHTML;el.innerHTML=ar?el.dataset.ar:el.dataset.en});draw()}
+onresize=()=>draw();draw()
+</script><script src="journey.js"></script><script src="andalus.js"></script></html><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6b559dbdd782717',t:'MTc5NzUwNDQ2MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6b559dbdd782717',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
